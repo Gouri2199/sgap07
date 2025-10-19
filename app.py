@@ -7,7 +7,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.ensemble import RandomForestClassifier
 import pyautogui
 
-data = pd.read_csv("data//datapro.csv")
+data = pd.read_csv("dataset//datapro.csv")
 def determine_grade(scores):
     if scores >= 85 and scores <= 100:
         return 'Grade A'
@@ -42,10 +42,10 @@ st.title("Student Grade Prediction & Analysis")
 
 nav = st.sidebar.radio("Navigation",["Home","EDA","Prediction"])
 if nav == "Home":
-    st.image("data//Home.jpeg",width=621)
+    st.image("dataset//Home.jpeg",width=621)
 
 if nav == "EDA":
-    st.image("data//EDA.jpg")
+    st.image("dataset//EDA.jpg")
     if st.checkbox("**Show Dataset**"):
         st.dataframe(data)
 
